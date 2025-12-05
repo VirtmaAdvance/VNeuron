@@ -3,7 +3,7 @@
 	/// <summary>
 	/// 
 	/// </summary>
-    public class VNeuron
+    public class Neuron
     {
 
 		private double _learningRate;
@@ -17,12 +17,12 @@
         public double Bias { get; set; }
 
 		/// <summary>
-		/// Creates a new instance of the <see cref="VNeuron"/> class.
+		/// Creates a new instance of the <see cref="Neuron"/> class.
 		/// </summary>
 		/// <param name="name">The name to associate with the data.</param>
 		/// <param name="weight">The weight of the data (How close it is to the actual result).</param>
 		/// <param name="data">The data.</param>
-		public VNeuron(int inputDimension, double learningRate = 0.01)
+		public Neuron(int inputDimension, double learningRate = 0.01)
         {
 			_learningRate = learningRate;
 			Random random = new();
