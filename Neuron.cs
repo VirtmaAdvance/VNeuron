@@ -1,7 +1,7 @@
 ﻿namespace VNeuron
 {
 	/// <summary>
-	/// 
+	/// Manages artificial neuron data.
 	/// </summary>
     public class Neuron
     {
